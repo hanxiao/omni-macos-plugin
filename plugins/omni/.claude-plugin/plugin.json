@@ -19,5 +19,8 @@
     "local"
   ],
   "displayName": "Omni for Mac",
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://hanxiao.io/omni/#privacy",
+  "supportUrl": "https://github.com/hanxiao/omni-macos/issues",
+  "documentationUrl": "https://hanxiao.io/omni/guides/search-mac-files-from-claude-codex-cursor/"
 }
