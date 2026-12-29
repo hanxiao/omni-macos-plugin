@@ -2,7 +2,7 @@
 
 Search the files on your Mac by meaning, from Claude Code or Codex. Ask for "the contract with the termination clause" or "a photo of the whiteboard" and the agent gets paths, each with the passage that matched and its page, line, slide, cells or time. It covers documents, code, scanned PDFs, spreadsheets, slides, photos, recordings and videos, in any language.
 
-The plugin is one skill, which uses the `omni` command. For apps that cannot run a command, [the full plugin](https://github.com/hanxiao/omni-macos#agents) adds the same tools as a local MCP server.
+The plugin is one skill, which uses the `omni` command.
 
 ## What it needs
 
@@ -40,6 +40,6 @@ Indexing and search run on the Mac. What the agent then reads goes to its model,
 
 ## Links
 
-- [How to connect other agents](https://hanxiao.io/omni/guides/search-mac-files-from-claude-codex-cursor/)
+- [Help](https://hanxiao.io/omni/help/)
 - [Source](https://github.com/hanxiao/omni-macos), Apache 2.0. The model weights are CC BY-NC 4.0.
 - [Problems and questions](https://github.com/hanxiao/omni-macos/issues)

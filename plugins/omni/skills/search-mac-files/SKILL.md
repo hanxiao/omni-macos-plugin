@@ -19,7 +19,7 @@ Omni only finds what it has indexed. If a search comes back empty for something 
 
 `ls /Applications/Omni.app` says whether it is installed. If it is not, ask the user first, then `brew install omni`. The user opens it once, lets it download its search model (0.4 GB) and adds the folders to search. Do not answer macOS permission prompts for them.
 
-Where the command below cannot be run, as in a sandbox, the same tools are the MCP server `/Applications/Omni.app/Contents/Helpers/omni mcp`. `decide` is there once the user has downloaded the decision model.
+`decide` is there once the user has downloaded the decision model.
 
 ## Using it
 
