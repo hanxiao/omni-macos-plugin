@@ -7,7 +7,7 @@
     "url": "https://hanxiao.io"
   },
   "homepage": "https://hanxiao.io/omni",
-  "repository": "https://github.com/hanxiao/omni-macos",
+  "repository": "https://github.com/hanxiao/omni-macos-plugin",
   "license": "Apache-2.0",
   "keywords": [
     "search",
@@ -18,5 +18,6 @@
     "macos",
     "local"
   ],
-  "displayName": "Omni"
+  "displayName": "Omni for Mac",
+  "icon": "./.claude-plugin/icon.png"
 }

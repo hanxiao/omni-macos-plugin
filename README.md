@@ -1,8 +1,8 @@
-# Omni
+# Omni for Mac
 
-Search the files on your Mac by meaning, from Claude Code, Cowork or Codex. Ask for "the contract with the termination clause" or "a photo of the whiteboard" and the agent gets paths, each with the passage that matched and its page, line, slide, cells or time. It covers documents, code, scanned PDFs, spreadsheets, slides, photos, recordings and videos, in any language.
+Search the files on your Mac by meaning, from Claude Code or Codex. Ask for "the contract with the termination clause" or "a photo of the whiteboard" and the agent gets paths, each with the passage that matched and its page, line, slide, cells or time. It covers documents, code, scanned PDFs, spreadsheets, slides, photos, recordings and videos, in any language.
 
-The plugin holds a skill that uses the `omni` command, and the same tools as a local MCP server for apps that cannot run a command.
+The plugin is one skill, which uses the `omni` command. For apps that cannot run a command, [the full plugin](https://github.com/hanxiao/omni-macos#agents) adds the same tools as a local MCP server.
 
 ## What it needs
 
@@ -38,4 +38,4 @@ Indexing and search run on the Mac. What the agent then reads goes to its model,
 - [Source](https://github.com/hanxiao/omni-macos), Apache 2.0. The model weights are CC BY-NC 4.0.
 - [Problems and questions](https://github.com/hanxiao/omni-macos/issues)
 
-This repository is the plugin alone, copied from [hanxiao/omni-macos](https://github.com/hanxiao/omni-macos) at each release. Changes go there.
+This repository is made from [hanxiao/omni-macos](https://github.com/hanxiao/omni-macos) at each release. Changes go there.

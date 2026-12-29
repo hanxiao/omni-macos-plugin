@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "omni-macos",
-      "displayName": "Omni",
+      "displayName": "Omni for Mac",
       "source": "./plugins/omni",
       "description": "Search the files on this Mac by meaning: documents, code, scans, photos, recordings and videos, down to the page, line or moment. Needs the free Omni app.",
       "category": "productivity",
